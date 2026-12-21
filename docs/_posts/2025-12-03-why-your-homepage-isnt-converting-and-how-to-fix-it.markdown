@@ -21,7 +21,7 @@ Open an incognito window, load your homepage, and time yourself. Can you describ
 - Vague benefit statements ("empower teams," "drive growth")
 - Feature lists with no outcome attached
 
-**The fix:** Rewrite your headline and subheadline to pass the "drunk stranger at a bar" test. If you couldn't explain your product to someone after three drinks, the messaging is too complex.
+**The fix:** Rewrite your headline and subheadline so a stranger could explain your product after one look. If they couldn't, the messaging is too complex.
 
 ## Check your value proposition hierarchy
 
@@ -39,7 +39,7 @@ Each element should lead to the next. If your headline mentions "sales teams," y
 
 ## Audit your CTA strategy
 
-Multiple CTAs competing for attention is poison. "Start Free Trial" vs. "Book a Demo" vs. "Download Whitepaper" vs. "Watch Video" forces cognitive load. Visitors freeze.
+Multiple CTAs competing for attention hurt conversion. "Start Free Trial" vs. "Book a Demo" vs. "Download Whitepaper" vs. "Watch Video" forces cognitive load. Visitors freeze.
 
 **The fix:** Pick one primary CTA based on your sales model:
 - Product-led growth → "Start Free Trial"
@@ -73,7 +73,7 @@ Open your homepage in a private window and pretend you're a prospect. What's you
 - Comparing solutions?
 - Ready to buy but need technical details?
 
-Most homepages optimize for one journey (usually the ready-to-buy visitor) and ignore the 80% who need education first.
+Most homepages optimize for one journey (usually the ready-to-buy visitor) and ignore the 80% who need education first. [Beyond "Book a Demo"]({% post_url 2026-03-27-beyond-book-a-demo-why-your-high-friction-website-is-costing-you-leads %}) shows how to serve both.
 
 **The fix:** Build clear paths for each stage:
 - **Early stage:** Comparison guides, educational content, category explainers
@@ -86,7 +86,7 @@ Make these paths obvious through navigation and content structure.
 
 Conversion optimization is moot if visitors bounce before the page loads. B2B buyers are impatient — if your homepage takes more than 3 seconds, you're losing prospects.
 
-**The fix:** Run Lighthouse audits. Optimize images, defer non-critical JavaScript, implement caching. Page speed isn't just an SEO factor; it's a conversion factor.
+**The fix:** Run Lighthouse audits. Optimize images, defer non-critical JavaScript, implement caching. Page speed affects conversion as well as SEO.
 
 ## The real problem might be traffic quality
 
@@ -98,14 +98,15 @@ Check your traffic sources. Are visitors coming from relevant searches? Do your 
 
 ## Next steps
 
-Homepage conversion isn't about tricks or hacks. It's about clarity, trust, and guiding visitors toward the action you want.
+Homepage conversion comes down to clarity, trust, and guiding visitors toward the action you want. There are no tricks.
 
-Start with one change: rewrite the headline to pass the clarity test. See if it moves the needle. Then tackle the next issue.
+Start with one change: rewrite the headline to pass the clarity test. Measure the result. Then tackle the next issue.
 
 ## Related reading
 
-- [5 Homepage Mistakes That Cost B2B SaaS Companies Customers](/2025/12/03/5-homepage-mistakes-that-cost-b2b-saas-companies-customers.html) — the most common conversion killers
-- [Message Clarity Test](/2025/12/03/message-clarity-test-does-your-homepage-pass.html) — comprehensive clarity diagnostic
-- [The 20-Minute Homepage Audit](/2025/12/03/the-20-minute-homepage-audit-what-to-check-right-now.html) — quick self-assessment
+- [5 Homepage Mistakes That Cost B2B SaaS Companies Customers]({% post_url 2025-12-03-5-homepage-mistakes-that-cost-b2b-saas-companies-customers %}): the most common conversion killers
+- [Message Clarity Test]({% post_url 2025-12-03-message-clarity-test-does-your-homepage-pass %}): comprehensive clarity diagnostic
+- [The 20-Minute Homepage Audit]({% post_url 2025-12-03-the-20-minute-homepage-audit-what-to-check-right-now %}): quick self-assessment
+- [Stop Talking Features, Start Selling Outcomes]({% post_url 2025-12-29-stop-talking-features-start-selling-solutions-the-homepage-shift-your-saas-needs %}): the most common clarity fix
 
 **Want an expert analysis of why your homepage isn't converting?** Get a comprehensive audit that identifies exactly where prospects are dropping off and provides specific fixes. [Learn more at hmpgr.com](https://hmpgr.com).

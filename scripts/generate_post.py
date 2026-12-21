@@ -1,4 +1,5 @@
 import os
+import re
 import datetime
 import time
 import random
@@ -20,6 +21,38 @@ def get_existing_topics():
     if not os.path.exists(POSTS_DIR):
         return []
     return [f for f in os.listdir(POSTS_DIR) if f.endswith('.md') or f.endswith('.markdown')]
+
+
+def get_existing_posts():
+    """
+    Returns (post_id, title) for every published post. post_id is the
+    filename without extension, which is what Jekyll's post_url tag expects.
+    """
+    posts = []
+    for f in sorted(get_existing_topics()):
+        post_id = os.path.splitext(f)[0]
+        title = post_id[11:].replace("-", " ")
+        with open(os.path.join(POSTS_DIR, f)) as fh:
+            for line in fh:
+                if line.startswith("title:"):
+                    title = line.split(":", 1)[1].strip().strip('"')
+                    break
+        posts.append((post_id, title))
+    return posts
+
+
+def strip_invalid_post_links(content, valid_ids):
+    """
+    A post_url tag that points at a post that doesn't exist fails the whole
+    GitHub Pages build. Replace any such link with its plain link text.
+    """
+    def fix(match):
+        text, target = match.group(1), match.group(2)
+        if target in valid_ids:
+            return match.group(0)
+        print(f"⚠️ Removed link to unknown post: {target}")
+        return text
+    return re.sub(r"\[([^\]]+)\]\(\{% post_url ([^ ]+) %\}\)", fix, content)
 
 HUMANIZER_RULES = """
 You are an editor that removes signs of AI-generated writing without
@@ -115,15 +148,23 @@ def generate_with_retry(model, prompt, max_retries=5, initial_delay=10):
 def generate_blog_post():
     model = genai.GenerativeModel(MODEL_NAME)
     
-    existing_files = get_existing_topics()
+    existing_posts = get_existing_posts()
+    post_list = "\n".join(f"- {pid} | {title}" for pid, title in existing_posts)
     
     prompt = f"""
-    You are the content strategist for 'hmpgr', a B2B website audit tool.
+    You are the content strategist for 'hmpgr', an expert B2B homepage audit service.
     Brand Voice: Clear, confident, helpful, growth-oriented. No jargon.
     Target Audience: B2B SaaS founders, marketing managers, Small business owners.
     Goal: Teach them how to optimize their website for conversion.
     
-    Existing posts (to avoid): {existing_files[-5:]}
+    Every post already published (format: post_id | title):
+{post_list}
+
+    Do NOT write about a topic these posts already cover. In particular,
+    the blog already has posts on: the 5-second test, social proof and
+    testimonials, features vs. outcomes, navigation and choice overload,
+    skimmable layouts, form friction, CTA hierarchy and demo alternatives.
+    Pick a topic that is clearly different from every title above.
 
     Task:
     1. Generate a unique, high-impact topic about B2B website optimization.
@@ -137,11 +178,18 @@ def generate_blog_post():
     ---
     
     Body Requirements:
-    - Use H2 (##) and H3 (###) for structure.
-    - Keep sentences short.
-    - Focus on "Actionable advice".
-    - Include a specific "Pro Tip" section.
-    - End with a call to action to use the free audit tool at hmpgr.com.
+    - Use H2 (##) and H3 (###) for structure, in sentence case.
+    - Keep sentences short, but vary their length.
+    - Focus on actionable advice with concrete examples.
+    - Include one practical test or check the reader can run themselves.
+    - Link to 2-4 related existing posts inline, where they genuinely help
+      the reader. Use Jekyll's post_url tag with a post_id from the list
+      above, exactly like this: [link text]({{% post_url POST_ID %}})
+      Only use post_ids from the list. Never invent URLs.
+    - Finish with a "## Related reading" section listing 3 of those posts in
+      the same format, each followed by a colon and a short description.
+    - End with one line inviting the reader to get an expert homepage audit
+      at [hmpgr.com](https://hmpgr.com). Do not call the audit free or instant.
     """
 
     response = generate_with_retry(model, prompt)
@@ -181,6 +229,8 @@ if __name__ == "__main__":
         model = genai.GenerativeModel(MODEL_NAME)
         post_content = generate_blog_post()
         post_content = humanize_content(model, post_content)
+        valid_ids = {pid for pid, _ in get_existing_posts()}
+        post_content = strip_invalid_post_links(post_content, valid_ids)
         save_post(post_content)
     except Exception as e:
         print(f"⚠️ Skipped generation due to error: {e}")

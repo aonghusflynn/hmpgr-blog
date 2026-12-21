@@ -230,10 +230,10 @@ Focus on Core Web Vitals (Google's official speed metrics).
 - Improve server response time
 - Eliminate render-blocking resources
 
-### First Input Delay (FID)
-**Target:** <100ms.
-**What it measures:** page responsiveness.
-**For B2B homepages:** how quickly CTA buttons respond.
+### Interaction to Next Paint (INP)
+**Target:** ≤200ms.
+**What it measures:** how quickly the page responds to clicks, taps and key presses. (INP replaced First Input Delay as a Core Web Vital in March 2024.)
+**For B2B homepages:** how quickly CTA buttons, menus and form fields respond.
 
 **If slow:**
 - Reduce JavaScript execution
@@ -370,7 +370,7 @@ If your page loads in 2 seconds but has a 5% demo request rate against an indust
 A well-optimized B2B homepage should hit:
 - Load time: <3 seconds on 3G mobile
 - LCP: <2.5 seconds
-- FID: <100ms
+- INP: ≤200ms
 - CLS: <0.1
 - Above-the-fold includes all critical conversion elements
 - Below-the-fold lazy loads appropriately
@@ -391,7 +391,7 @@ That's achievable with proper optimization while keeping conversion-critical ele
 - Prioritize the above-the-fold critical path.
 - Test the impact of changes on conversion.
 
-## The real goal
+## Why this matters
 
 The goal isn't the fastest possible homepage. It's the homepage that converts best.
 
@@ -401,8 +401,11 @@ Performance and conversion aren't opposites. Optimize for the outcome (conversio
 
 ## Related reading
 
-- [B2B Homepage SEO: Schema Markup](/2025/12/03/b2b-homepage-seo-schema-markup-that-actually-matters.html) — technical SEO that actually matters
-- [How to Structure Your B2B Homepage](/2025/12/03/how-to-structure-your-b2b-homepage-for-maximum-conversions.html) — structure for conversion
-- [The 20-Minute Homepage Audit](/2025/12/03/the-20-minute-homepage-audit-what-to-check-right-now.html) — quick performance check included
+- [B2B Homepage SEO: Schema Markup]({% post_url 2025-12-03-b2b-homepage-seo-schema-markup-that-actually-matters %}): technical SEO that actually matters
+- [How to Structure Your B2B Homepage]({% post_url 2025-12-03-how-to-structure-your-b2b-homepage-for-maximum-conversions %}): structure for conversion
+- [The 20-Minute Homepage Audit]({% post_url 2025-12-03-the-20-minute-homepage-audit-what-to-check-right-now %}): quick performance check included
+- [The 5-Second Test]({% post_url 2026-02-06-the-5-second-rule-is-your-homepage-losing-customers-before-they-even-scroll %}): why load time eats into your first five seconds
+- [What Makes the Best Website in the World?]({% post_url 2025-12-07-what-makes-the-best-website-in-the-world %}): lighter pages as a sustainability principle
+- [B2B Homepage SEO: Schema Markup]({% post_url 2025-12-03-b2b-homepage-seo-schema-markup-that-actually-matters %}): the other half of technical homepage SEO
 
 **Want expert analysis of your homepage's performance vs. conversion balance?** Get a comprehensive audit that identifies exactly what to optimize and what to preserve. [Learn more at hmpgr.com](https://hmpgr.com).

@@ -37,7 +37,7 @@ Without scrolling, what's visible?
 - Company mission statement instead of customer value
 - Important information hidden below the fold
 
-**Quick fix:** Prioritize ruthlessly. Push customer value above the fold and everything else down.
+**Quick fix:** Be strict about priority. Push customer value above the fold and everything else down.
 
 ## Minute 7–9: Value proposition analysis
 
@@ -252,8 +252,12 @@ Small improvements compound. You don't need a redesign — just systematic ident
 
 ## Related reading
 
-- [5 Homepage Mistakes That Cost B2B SaaS Companies Customers](/2025/12/03/5-homepage-mistakes-that-cost-b2b-saas-companies-customers.html) — the biggest conversion killers
-- [Message Clarity Test](/2025/12/03/message-clarity-test-does-your-homepage-pass.html) — deep dive on messaging
-- [Homepage Performance vs. Conversion](/2025/12/03/homepage-performance-vs-conversion-finding-the-balance.html) — speed optimization guide
+- [5 Homepage Mistakes That Cost B2B SaaS Companies Customers]({% post_url 2025-12-03-5-homepage-mistakes-that-cost-b2b-saas-companies-customers %}): the biggest conversion killers
+- [Message Clarity Test]({% post_url 2025-12-03-message-clarity-test-does-your-homepage-pass %}): deep dive on messaging
+- [Homepage Performance vs. Conversion]({% post_url 2025-12-03-homepage-performance-vs-conversion-finding-the-balance %}): speed optimization guide
+- [The Friction Fix]({% post_url 2026-02-11-the-friction-fix-how-to-stop-losing-leads-at-the-finish-line %}): fixing the conversion path you just checked
+- [The 5-Second Test]({% post_url 2026-02-06-the-5-second-rule-is-your-homepage-losing-customers-before-they-even-scroll %}): the first three minutes in more depth
+- [Why Your Homepage Isn't Converting]({% post_url 2025-12-03-why-your-homepage-isnt-converting-and-how-to-fix-it %}): a deeper diagnosis once you've found the problems
+- [B2B Homepage SEO: Schema Markup]({% post_url 2025-12-03-b2b-homepage-seo-schema-markup-that-actually-matters %}): the technical SEO this audit skips
 
 **Want an expert audit that goes deeper than this checklist?** Get a comprehensive homepage analysis that identifies every conversion killer and provides specific fixes. [Learn more at hmpgr.com](https://hmpgr.com).

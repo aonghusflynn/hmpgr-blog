@@ -303,8 +303,10 @@ Message clarity isn't subjective. It either works (visitors understand and trust
 
 ## Related reading
 
-- [Why Your Value Proposition Isn't Clear](/2025/12/03/why-your-homepages-value-proposition-isnt-clear-with-examples.html) — common problems with examples
-- [Above the Fold](/2025/12/03/above-the-fold-what-b2b-buyers-need-to-see-in-3-seconds.html) — what buyers need to see first
-- [Before & After: Homepage Rewrites](/2025/12/03/before-and-after-homepage-rewrites-that-doubled-conversions.html) — real clarity transformations
+- [Why Your Value Proposition Isn't Clear]({% post_url 2025-12-03-why-your-homepages-value-proposition-isnt-clear-with-examples %}): common problems with examples
+- [Above the Fold]({% post_url 2025-12-03-above-the-fold-what-b2b-buyers-need-to-see-in-3-seconds %}): what buyers need to see first
+- [Before & After: Homepage Rewrites]({% post_url 2025-12-03-before-and-after-homepage-rewrites-that-doubled-conversions %}): real clarity transformations
+- [The 5-Second Test]({% post_url 2026-02-06-the-5-second-rule-is-your-homepage-losing-customers-before-they-even-scroll %}): fixing the hero once you know it fails
+- [The Skim Test]({% post_url 2026-02-04-the-skim-test-how-to-convert-the-b2b-buyer-who-has-no-time-to-read %}): the subheading-only read
 
 **Want an expert evaluation of your homepage's message clarity with specific rewrites?** Get a comprehensive audit that tests your messaging against all these criteria. [Learn more at hmpgr.com](https://hmpgr.com).

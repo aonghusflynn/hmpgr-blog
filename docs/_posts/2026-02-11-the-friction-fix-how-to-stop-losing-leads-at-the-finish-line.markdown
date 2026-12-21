@@ -2,64 +2,67 @@
 layout: post
 title: "The Friction Fix: How to Stop Losing Leads at the Finish Line"
 date: 2026-02-11 08:41:53
-categories: [conversion, growth]
+categories: [conversion, forms]
 ---
 
-You did the hard part.
+You did the hard part. The ad worked, the blog post ranked, and a busy B2B buyer clicked through. They're interested. They go to sign up, and then they leave.
 
-You ran the ads. You wrote the blog posts. You convinced a busy B2B buyer to click your link. They're on the page, and they're interested.
-
-Then they leave.
-
-In B2B SaaS we obsess over getting people *to* the website. We forget to look at what happens once they try to take action. Usually they hit friction, and friction is anything that makes a task feel like work. If converting feels like work, the lead quits.
-
-Here's how to find the invisible barriers and pull them out.
+We spend a lot of effort getting people *to* the website and much less on what happens when they try to act. Friction is anything that makes that last step feel like work. If converting feels like work, people quit.
 
 ## 1. Cut the form
 
-Every field you add drops your conversion rate. It's been measured many times.
+Every field you add lowers the number of people who finish. Founders want qualified leads, so the form asks for phone number, company size, job title and "how did you hear about us?" before the visitor has seen anything. That's an interrogation.
 
-Founders want "qualified" leads, so they ask for phone number, company size, job title, and "how did you hear about us?" before the visitor sees a demo. That's an interrogation, not an opt-in.
+If you don't need a field to deliver the next step, delete it.
 
-If you don't need the field right now to deliver value, delete it.
+- **Phone number.** Unless someone is calling them in the next five minutes, you don't need it yet.
+- **Company details.** Enrichment tools can work out company size and industry from a work email address.
+- **Two-column layouts.** Single-column forms are quicker to read and fill in.
 
-### What to trim:
-*   **The phone number field.** Unless someone is calling them in the next five minutes, you don't need it yet.
-*   **Self-typed company info.** Tools can pull company data from a work email address. Let them.
-*   **Two-column layouts.** Single-column forms are faster to read and faster to fill.
+You can collect the rest later in the sales process, once they're invested.
 
-## 2. Kill action anxiety
+## 2. Answer the questions behind the button
 
-When a visitor clicks a button, they're taking a small risk. They're wondering:
-*   "Will I get spammed?"
-*   "Do I need a credit card?"
-*   "How long will this take?"
+When a visitor hovers over your CTA, they're wondering:
 
-If those questions go unanswered next to your CTA, they hesitate. Hesitation is what kills conversion.
+- Will I get spammed?
+- Do I need a credit card?
+- How long will this take?
 
-### Add micro-copy under the button:
-*   "No credit card required."
-*   "Setup takes 2 minutes."
-*   "We hate spam too. Your data is safe."
+Unanswered, those questions turn into hesitation. A line of small text under the button costs nothing and answers them:
 
-It costs nothing and lowers the perceived cost of clicking.
+- "No credit card required."
+- "Takes two minutes to set up."
+- "One email a week. Unsubscribe any time."
 
-## 3. The thank-you page is wasted
+A short testimonial in the same spot helps too. See [How to Turn Vague Testimonials Into Ones That Sell]({% post_url 2026-01-16-the-trust-factor-how-to-turn-vague-testimonials-into-conversion-engines %}) for what makes a good one.
 
-The conversion doesn't end at "Submit."
+## 3. Don't waste the thank-you page
 
-Most B2B sites show a generic *"Thanks, we'll be in touch."* That's a dead end, and it kills the momentum you just built.
+Most B2B sites end the journey with "Thanks, we'll be in touch." That's a dead end, right when the visitor is most engaged.
 
-Use that page to tell them what happens next:
-*   "Check your inbox for a confirmation link."
-*   "Expect a call from our team within 24 hours."
-*   "While you wait, here's our getting-started guide."
+Tell them what happens next, and give them something to do while they wait:
 
-## Pro tip: the one-hand mobile test
-Open your site on your phone. Try to fill out your demo or sign-up form with one hand while walking. If it feels frustrating, slow, or the buttons are too small to hit, you're losing mobile leads. B2B buyers research on their phones more than you think.
+- "Check your inbox for a confirmation link."
+- "Someone from our team will call within one working day."
+- "While you wait, here's our getting-started guide."
 
-## Is friction hiding on your site?
+## 4. Try it one-handed
 
-You're too close to your own website to see the friction. Small barriers look like standard practice to you and like reasons to leave to your customers.
+Open your form on your phone and fill it in with one hand, standing up. If the fields are fiddly, the buttons are too small to hit, or the keyboard covers the submit button, you're losing mobile leads. Touch targets should be at least 44×44 pixels.
 
-**Get a free, instant audit at [hmpgr.com](https://hmpgr.com) to see exactly where leads are dropping off.**
+## 5. Check the ask isn't too big
+
+Sometimes the friction isn't the form. It's what the form is for. If the only option is "Book a 30-minute demo", visitors who are still researching have nowhere to go. [Beyond "Book a Demo"]({% post_url 2026-03-27-beyond-book-a-demo-why-your-high-friction-website-is-costing-you-leads %}) covers how to offer smaller first steps.
+
+## You're too close to see it
+
+Small barriers look like standard practice from the inside and like reasons to leave from the outside. Go through your own sign-up flow as a stranger at least once a quarter.
+
+## Related reading
+
+- [The Paradox of Choice]({% post_url 2026-01-28-the-paradox-of-choice-why-your-website-menu-is-killing-your-conversions %}): removing options that compete with your main action
+- [CTA Hierarchy]({% post_url 2025-12-03-cta-hierarchy-where-to-place-your-calls-to-action %}): friction and the primary CTA
+- [The 20-Minute Homepage Audit]({% post_url 2025-12-03-the-20-minute-homepage-audit-what-to-check-right-now %}): includes a conversion path check
+
+Want to see exactly where your leads drop off? [Get an expert audit at hmpgr.com](https://hmpgr.com).

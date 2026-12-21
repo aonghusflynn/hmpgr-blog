@@ -1,61 +1,75 @@
 ---
 layout: post
-title: "The 5-Second Rule: Is Your Homepage Losing Customers Before They Even Scroll?"
+title: "The 5-Second Test: Is Your Homepage Losing Customers Before They Scroll?"
 date: 2026-02-06 08:36:01
-categories: [conversion, growth]
+categories: [conversion, messaging]
+redirect_from:
+  - /2026/01/stop-losing-leads-to-confusion-how-to-pass-the-5-second-website-test/
+  - /2026/02/the-5-second-filter-how-to-stop-losing-leads-before-they-even-scroll/
+  - /2026/02/the-5-second-rule-is-your-hero-section-killing-your-conversion-rate/
 ---
 
-You have five seconds.
+You spent weeks on SEO, or paid for the LinkedIn click. A serious prospect finally lands on your homepage, and leaves within five seconds.
 
-That's roughly how long a visitor takes to decide whether your B2B solution is worth their time or whether to hit "back."
+That's roughly the window you get. In it, a visitor needs answers to three questions:
 
-Most B2B sites fail this test. They hide their value behind vague headlines and generic stock photos. If a visitor can't figure out what you do and who it's for in five seconds, you've lost the lead.
+1. **What do you offer?**
+2. **Is it for someone like me, and how does it make my life better?**
+3. **What do I do next?**
 
-Here's how to fix the above-the-fold area so they stay.
+If they have to scroll or hunt for any of those, most won't. This post is about the hero section that answers them. For the full list of what belongs above the fold, see [Above the Fold: What B2B Buyers Need to See in 3 Seconds]({% post_url 2025-12-03-above-the-fold-what-b2b-buyers-need-to-see-in-3-seconds %}).
 
-## Three questions your homepage has to answer
+## Clever loses to clear
 
-To pass the 5-second test, your hero section has to answer three things without anyone scrolling:
+Many B2B companies try to sound enterprise-ready with phrases like "Empowering the future of digital synergy" or "Driving digital transformation." They feel safe to write, and to a visitor they're noise. They don't say what you do.
 
-1.  **What do you offer?** Be literal, not metaphorical.
-2.  **How does it make my life better?** Focus on the outcome.
-3.  **What do I do next?** A clear path to action.
+The cause is usually the curse of knowledge. You know the product so well that a vague line feels complete to you. A stranger has nothing to fill the gaps with.
 
-If your headline reads "Empowering Synergy for Global Enterprises," you're failing the first one. Use plain English.
+Compare:
 
-## Stop using mystery imagery
+- "We provide an integrated suite for organisational efficiency."
+- "We help HR teams run payroll in 10 minutes."
 
-A lot of B2B SaaS companies use abstract 3D shapes or photos of people shaking hands. These visuals add nothing.
+The first is a puzzle. The second answers all three questions.
 
-Visuals should be functional. If you sell software, show the software. If you sell a service, show the result of that service.
+## A hero section that works
 
-The image is a silent pitch. It should reinforce the headline, not compete with it. A screenshot of the dashboard tells the visitor "this is software" before they read a word.
+Four pieces, in this order.
 
-## The structure of a hero section that converts
+**The headline: the result.** The biggest text on the page. Say what changes for the customer, not how the product works.
+*"Know exactly which campaigns are driving sales"* rather than *"AI-driven cross-channel attribution platform."*
 
-### The headline
-This is the big promise. Largest text on the page. Center it on the primary benefit.
-*Example:* "Automate Your B2B Invoicing in Half the Time."
+**The subheadline: the how, and who it's for.** One or two short sentences.
+*"Connect your ad accounts and CRM, and see revenue by campaign in one dashboard. Built for B2B marketing teams."*
 
-### The subheadline
-This is where you explain how. Just enough detail to build credibility.
-*Example:* "Connect your bank account, sync with your CRM, and send professional invoices in three clicks."
+**One primary CTA.** A high-contrast button with specific text. "Start free trial" or "Get a demo", not "Submit" or "Learn more". [CTA Hierarchy]({% post_url 2025-12-03-cta-hierarchy-where-to-place-your-calls-to-action %}) explains how to choose it.
 
-### The primary CTA
-Give them one choice, not five. Use a high-contrast color that stands out from the rest of the page.
-*Example:* "Start Free Trial" or "Get a Demo."
+**A risk reducer under the button.** One short line: "No credit card required" or "Set up in two minutes."
 
-### A no-risk reassurance
-Add a tiny line of text under the button to lower the perceived cost.
-*Example:* "No credit card required" or "Takes 2 minutes to set up."
+## Show the real thing
 
-### Pro tip: the blur test
-Screenshot your homepage and apply a heavy blur filter in any image editor. Can you still tell where the main button is and which element matters most? If not, your design is too cluttered. A page that converts has a visual hierarchy that survives even when blurred.
+Abstract 3D shapes and stock photos of handshakes add nothing. A screenshot of your dashboard tells the visitor "this is software, and this is what it looks like" before they've read a word. If you sell a service, show the result of the service.
 
-## How clear is your homepage?
+## Don't let speed undo your work
 
-Clarity is the cheapest growth lever you have. You don't always need more traffic; often, you just need to stop confusing the traffic you already have.
+If the page takes four seconds to load, a lot of visitors leave before the headline appears, and the five seconds started when they clicked. Oversized images and heavy scripts are the usual culprits. [Homepage Performance vs. Conversion]({% post_url 2025-12-03-homepage-performance-vs-conversion-finding-the-balance %}) covers what to cut and what to keep.
 
-If you aren't sure where your site is leaking leads:
+## Test it on a stranger
 
-**Get a free, instant breakdown of your conversion gaps at [hmpgr.com](https://hmpgr.com).**
+Show your homepage to someone who knows nothing about your industry for five seconds. Close the laptop and ask the three questions. Do it with three different people. If they can't answer, rewrite the headline first.
+
+If you don't have strangers to hand, the blur test helps: screenshot the hero and blur it heavily. You should still be able to see where the main button is and which element matters most.
+
+## Three things to do today
+
+1. **Cut the fluff words.** Delete "innovative", "world-class" and "robust" from the hero. They take up space and say nothing.
+2. **Count the "we"s.** Compare "we" to "you" in the hero and flip the ratio.
+3. **Keep one goal.** Don't ask for a sign-up, a video view and a blog read in the same space.
+
+## Related reading
+
+- [Message Clarity Test: Does Your Homepage Pass?]({% post_url 2025-12-03-message-clarity-test-does-your-homepage-pass %}): the stranger test and a dozen more
+- [The Psychology of B2B First Impressions]({% post_url 2025-12-03-the-psychology-of-b2b-first-impressions %}): what buyers judge before they read
+- [The Skim Test]({% post_url 2026-02-04-the-skim-test-how-to-convert-the-b2b-buyer-who-has-no-time-to-read %}): keeping them once they do scroll
+
+Want to know what your hero section says to a stranger? [Get an expert audit at hmpgr.com](https://hmpgr.com).

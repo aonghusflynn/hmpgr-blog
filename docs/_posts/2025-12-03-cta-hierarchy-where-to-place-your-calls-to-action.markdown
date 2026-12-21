@@ -16,7 +16,7 @@ Visitors shouldn't have to think about what to do next. Guide them to one primar
 2. Secondary CTA (less prominent, alternative path)
 3. Tertiary options (text links, subtle)
 
-Think of it like a highway system: one main road (primary), a few exits (secondary), and local access roads (tertiary). For the complete page structure, see [How to Structure Your B2B Homepage](/2025/12/03/how-to-structure-your-b2b-homepage-for-maximum-conversions.html).
+Think of it like a highway system: one main road (primary), a few exits (secondary), and local access roads (tertiary). For the complete page structure, see [How to Structure Your B2B Homepage]({% post_url 2025-12-03-how-to-structure-your-b2b-homepage-for-maximum-conversions %}).
 
 ## Primary CTA: your main conversion goal
 
@@ -71,7 +71,7 @@ Match it to your business model and typical buyer journey.
 - "Get Started" → leads to choice of trial or demo
 - "Schedule Demo" → with trial available as secondary
 
-**The friction test:** Your primary CTA should be the lowest-friction action that still gets you a qualified lead or user.
+**The friction test:** Your primary CTA should be the lowest-friction action that still gets you a qualified lead or user. For visitors who aren't ready for that, see [Beyond "Book a Demo"]({% post_url 2026-03-27-beyond-book-a-demo-why-your-high-friction-website-is-costing-you-leads %}).
 
 ## Secondary CTA: alternative path
 
@@ -176,7 +176,7 @@ Cognitive overload. Conversion drops.
 
 **2. Unclear what happens next.** "Submit" with no context about what you're submitting or what happens after.
 
-**3. High friction for early stage.** Requiring 15 fields of information before someone can try your product.
+**3. High friction for early stage.** Requiring 15 fields of information before someone can try your product. [The Friction Fix]({% post_url 2026-02-11-the-friction-fix-how-to-stop-losing-leads-at-the-finish-line %}) covers what to cut.
 
 **4. Inconsistent CTAs.** Different wording each time confuses visitors about whether it's the same action.
 
@@ -273,8 +273,10 @@ Most conversion problems come from unclear hierarchy. Fix that before optimizing
 
 ## Related reading
 
-- [How to Structure Your B2B Homepage](/2025/12/03/how-to-structure-your-b2b-homepage-for-maximum-conversions.html) — the complete section-by-section guide
-- [Above the Fold](/2025/12/03/above-the-fold-what-b2b-buyers-need-to-see-in-3-seconds.html) — what buyers need to see in 3 seconds
-- [Before & After: Homepage Rewrites](/2025/12/03/before-and-after-homepage-rewrites-that-doubled-conversions.html) — real CTA changes that doubled conversions
+- [How to Structure Your B2B Homepage]({% post_url 2025-12-03-how-to-structure-your-b2b-homepage-for-maximum-conversions %}): the complete section-by-section guide
+- [Above the Fold]({% post_url 2025-12-03-above-the-fold-what-b2b-buyers-need-to-see-in-3-seconds %}): what buyers need to see in 3 seconds
+- [Before & After: Homepage Rewrites]({% post_url 2025-12-03-before-and-after-homepage-rewrites-that-doubled-conversions %}): real CTA changes that doubled conversions
+- [Beyond "Book a Demo"]({% post_url 2026-03-27-beyond-book-a-demo-why-your-high-friction-website-is-costing-you-leads %}): CTAs for each level of buyer intent
+- [The Friction Fix]({% post_url 2026-02-11-the-friction-fix-how-to-stop-losing-leads-at-the-finish-line %}): removing friction from forms and buttons
 
 **Want expert analysis of your CTA strategy and specific recommendations?** Get a comprehensive audit that evaluates your conversion architecture. [Learn more at hmpgr.com](https://hmpgr.com).
