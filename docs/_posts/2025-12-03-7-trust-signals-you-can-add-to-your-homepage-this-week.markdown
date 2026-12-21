@@ -157,5 +157,7 @@ Trust signals aren't about bragging. They're about eliminating friction in the b
 - [How to Structure Your B2B Homepage]({% post_url 2025-12-03-how-to-structure-your-b2b-homepage-for-maximum-conversions %}): complete page structure
 - [Social Proof on B2B Websites]({% post_url 2026-01-02-the-unseen-force-how-social-proof-drives-b2b-website-conversions %}): where to place proof on the page
 - [How to Turn Vague Testimonials Into Ones That Sell]({% post_url 2026-01-16-the-trust-factor-how-to-turn-vague-testimonials-into-conversion-engines %}): getting specific quotes from customers
+- [The B2B Pricing Page]({% post_url 2026-12-09-the-b2b-pricing-page-show-the-price-and-make-the-choice-easy %}): putting transparent pricing into practice
+- [Your About Page Isn't About You]({% post_url 2026-03-02-your-about-page-is-not-about-you %}): team transparency on the About page
 
 **Want to know which trust signals you're missing and where to place them?** Get an expert audit that analyzes your homepage's credibility from an enterprise buyer's perspective. [Learn more at hmpgr.com](https://hmpgr.com).

@@ -71,5 +71,6 @@ If you don't have strangers to hand, the blur test helps: screenshot the hero an
 - [Message Clarity Test: Does Your Homepage Pass?]({% post_url 2025-12-03-message-clarity-test-does-your-homepage-pass %}): the stranger test and a dozen more
 - [The Psychology of B2B First Impressions]({% post_url 2025-12-03-the-psychology-of-b2b-first-impressions %}): what buyers judge before they read
 - [The Skim Test]({% post_url 2026-02-04-the-skim-test-how-to-convert-the-b2b-buyer-who-has-no-time-to-read %}): keeping them once they do scroll
+- [How to Write a "How It Works" Section]({% post_url 2026-06-01-how-to-write-a-how-it-works-section-that-converts %}): the section that comes after the hero
 
 Want to know what your hero section says to a stranger? [Get an expert audit at hmpgr.com](https://hmpgr.com).

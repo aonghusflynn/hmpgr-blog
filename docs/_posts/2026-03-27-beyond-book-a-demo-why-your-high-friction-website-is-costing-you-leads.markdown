@@ -74,5 +74,6 @@ Put one genuinely useful asset, such as a calculator, template or teardown, out 
 - [The Friction Fix]({% post_url 2026-02-11-the-friction-fix-how-to-stop-losing-leads-at-the-finish-line %}): what to do once they do click
 - [5 Homepage Mistakes That Cost B2B SaaS Companies Customers]({% post_url 2025-12-03-5-homepage-mistakes-that-cost-b2b-saas-companies-customers %}): "no clear user journey" is mistake five
 - [How to Structure Your B2B Homepage]({% post_url 2025-12-03-how-to-structure-your-b2b-homepage-for-maximum-conversions %}): where each CTA sits in the page flow
+- [Your Homepage Is Only Half the Job]({% post_url 2026-10-23-your-homepage-is-only-half-the-job-building-for-buyers-who-research-alone %}): serving buyers who research on their own
 
 Is your homepage asking for too much too soon? [Get an expert audit at hmpgr.com](https://hmpgr.com).

@@ -239,5 +239,7 @@ Your homepage should be optimized for your buyers, not for generic best practice
 - [How to Write Homepage Copy That Converts Enterprise Buyers]({% post_url 2025-12-03-how-to-write-homepage-copy-that-converts-enterprise-buyers %}): enterprise-specific copywriting
 - [Homepage Teardowns]({% post_url 2025-12-03-homepage-teardowns-what-top-b2b-saas-companies-get-right %}): what top companies get right
 - [Stop Talking Features, Start Selling Outcomes]({% post_url 2025-12-29-stop-talking-features-start-selling-solutions-the-homepage-shift-your-saas-needs %}): the outcome-first principle behind Case 8
+- [The B2B Pricing Page]({% post_url 2026-12-09-the-b2b-pricing-page-show-the-price-and-make-the-choice-easy %}): the pricing change behind Case 6
+- [Help Buyers Self-Select]({% post_url 2026-10-14-help-b2b-buyers-self-select-and-filter-out-bad-fit-leads %}): the segmentation behind Case 5
 
 **Want expert analysis of what changes would most impact your conversion rate?** Get a comprehensive audit with specific before-and-after recommendations. [Learn more at hmpgr.com](https://hmpgr.com).

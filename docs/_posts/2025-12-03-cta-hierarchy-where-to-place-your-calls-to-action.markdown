@@ -278,5 +278,6 @@ Most conversion problems come from unclear hierarchy. Fix that before optimizing
 - [Before & After: Homepage Rewrites]({% post_url 2025-12-03-before-and-after-homepage-rewrites-that-doubled-conversions %}): real CTA changes that doubled conversions
 - [Beyond "Book a Demo"]({% post_url 2026-03-27-beyond-book-a-demo-why-your-high-friction-website-is-costing-you-leads %}): CTAs for each level of buyer intent
 - [The Friction Fix]({% post_url 2026-02-11-the-friction-fix-how-to-stop-losing-leads-at-the-finish-line %}): removing friction from forms and buttons
+- [Help Buyers Self-Select]({% post_url 2026-10-14-help-b2b-buyers-self-select-and-filter-out-bad-fit-leads %}): segmenting without CTA chaos
 
 **Want expert analysis of your CTA strategy and specific recommendations?** Get a comprehensive audit that evaluates your conversion architecture. [Learn more at hmpgr.com](https://hmpgr.com).

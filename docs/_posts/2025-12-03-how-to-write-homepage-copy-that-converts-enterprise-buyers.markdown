@@ -177,5 +177,6 @@ Your copy becomes part of their internal pitch. Make it easy for them to advocat
 - [Before & After: Homepage Rewrites]({% post_url 2025-12-03-before-and-after-homepage-rewrites-that-doubled-conversions %}): real transformations that worked
 - [Beyond Keywords: Writing in Your Customer's Own Words]({% post_url 2025-12-30-beyond-keywords-how-to-speak-your-customers-language-for-massive-conversions %}): finding your customers' exact phrasing
 - [The Specificity Secret]({% post_url 2026-01-21-the-specificity-secret-turning-vague-praise-into-high-converting-trust-signals %}): replacing adjectives with numbers
+- [Help Buyers Self-Select]({% post_url 2026-10-14-help-b2b-buyers-self-select-and-filter-out-bad-fit-leads %}): giving each stakeholder their own path
 
 **Want an expert review of your homepage copy from an enterprise buyer's perspective?** Get a comprehensive audit that identifies messaging gaps and provides specific rewrites. [Learn more at hmpgr.com](https://hmpgr.com).

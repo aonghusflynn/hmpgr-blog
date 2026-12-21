@@ -71,5 +71,6 @@ The best website in the world is built on values: it puts people first, works fo
 - [How to Structure Your B2B Homepage]({% post_url 2025-12-03-how-to-structure-your-b2b-homepage-for-maximum-conversions %}): turning these principles into a page
 - [The Psychology of B2B First Impressions]({% post_url 2025-12-03-the-psychology-of-b2b-first-impressions %}): what visitors judge before they read
 - [Beyond "Book a Demo"]({% post_url 2026-03-27-beyond-book-a-demo-why-your-high-friction-website-is-costing-you-leads %}): designing for the whole journey, not just the ready buyer
+- [Your About Page Isn't About You]({% post_url 2026-03-02-your-about-page-is-not-about-you %}): putting these values on your About page
 
 Does your site reflect these principles? [Get an expert audit at hmpgr.com](https://hmpgr.com).

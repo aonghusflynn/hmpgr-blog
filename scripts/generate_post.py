@@ -163,7 +163,9 @@ def generate_blog_post():
     Do NOT write about a topic these posts already cover. In particular,
     the blog already has posts on: the 5-second test, social proof and
     testimonials, features vs. outcomes, navigation and choice overload,
-    skimmable layouts, form friction, CTA hierarchy and demo alternatives.
+    skimmable layouts, form friction, CTA hierarchy and demo alternatives,
+    pricing pages, audience segmentation and self-selection, About pages,
+    "How it works" sections, and self-serve research paths.
     Pick a topic that is clearly different from every title above.
 
     Task:

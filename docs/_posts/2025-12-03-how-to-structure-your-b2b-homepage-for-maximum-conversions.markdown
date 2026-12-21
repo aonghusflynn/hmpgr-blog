@@ -310,5 +310,6 @@ Adjust your structure based on actual user behavior, not assumptions.
 - [Social Proof on B2B Websites]({% post_url 2026-01-02-the-unseen-force-how-social-proof-drives-b2b-website-conversions %}): placing proof throughout the page
 - [The Skim Test]({% post_url 2026-02-04-the-skim-test-how-to-convert-the-b2b-buyer-who-has-no-time-to-read %}): making each section work for scanners
 - [What Makes the Best Website in the World?]({% post_url 2025-12-07-what-makes-the-best-website-in-the-world %}): the principles behind the structure
+- [How to Write a "How It Works" Section]({% post_url 2026-06-01-how-to-write-a-how-it-works-section-that-converts %}): writing Section 5 well
 
 **Want expert analysis of your homepage structure and specific recommendations?** Get a comprehensive audit that evaluates your information architecture and conversion flow. [Learn more at hmpgr.com](https://hmpgr.com).

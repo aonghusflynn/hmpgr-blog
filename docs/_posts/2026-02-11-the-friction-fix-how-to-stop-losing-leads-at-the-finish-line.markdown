@@ -64,5 +64,6 @@ Small barriers look like standard practice from the inside and like reasons to l
 - [The Paradox of Choice]({% post_url 2026-01-28-the-paradox-of-choice-why-your-website-menu-is-killing-your-conversions %}): removing options that compete with your main action
 - [CTA Hierarchy]({% post_url 2025-12-03-cta-hierarchy-where-to-place-your-calls-to-action %}): friction and the primary CTA
 - [The 20-Minute Homepage Audit]({% post_url 2025-12-03-the-20-minute-homepage-audit-what-to-check-right-now %}): includes a conversion path check
+- [The B2B Pricing Page]({% post_url 2026-12-09-the-b2b-pricing-page-show-the-price-and-make-the-choice-easy %}): removing friction from the pricing page
 
 Want to see exactly where your leads drop off? [Get an expert audit at hmpgr.com](https://hmpgr.com).

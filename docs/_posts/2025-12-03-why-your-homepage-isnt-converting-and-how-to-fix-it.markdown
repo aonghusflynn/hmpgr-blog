@@ -108,5 +108,6 @@ Start with one change: rewrite the headline to pass the clarity test. Measure th
 - [Message Clarity Test]({% post_url 2025-12-03-message-clarity-test-does-your-homepage-pass %}): comprehensive clarity diagnostic
 - [The 20-Minute Homepage Audit]({% post_url 2025-12-03-the-20-minute-homepage-audit-what-to-check-right-now %}): quick self-assessment
 - [Stop Talking Features, Start Selling Outcomes]({% post_url 2025-12-29-stop-talking-features-start-selling-solutions-the-homepage-shift-your-saas-needs %}): the most common clarity fix
+- [Your Homepage Is Only Half the Job]({% post_url 2026-10-23-your-homepage-is-only-half-the-job-building-for-buyers-who-research-alone %}): building paths for buyers at every stage
 
 **Want an expert analysis of why your homepage isn't converting?** Get a comprehensive audit that identifies exactly where prospects are dropping off and provides specific fixes. [Learn more at hmpgr.com](https://hmpgr.com).
