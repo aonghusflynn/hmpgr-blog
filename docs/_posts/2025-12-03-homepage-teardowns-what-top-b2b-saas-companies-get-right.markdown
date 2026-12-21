@@ -203,8 +203,11 @@ Your homepage should be optimized for your ICP, not for a generic best-practices
 
 ## Related reading
 
-- [How to Structure Your B2B Homepage](/2025/12/03/how-to-structure-your-b2b-homepage-for-maximum-conversions.html) — apply these patterns to your site
-- [Above the Fold](/2025/12/03/above-the-fold-what-b2b-buyers-need-to-see-in-3-seconds.html) — what to prioritize first
-- [How to Write Homepage Copy That Converts Enterprise Buyers](/2025/12/03/how-to-write-homepage-copy-that-converts-enterprise-buyers.html) — enterprise-specific copywriting
+- [How to Structure Your B2B Homepage]({% post_url 2025-12-03-how-to-structure-your-b2b-homepage-for-maximum-conversions %}): apply these patterns to your site
+- [Above the Fold]({% post_url 2025-12-03-above-the-fold-what-b2b-buyers-need-to-see-in-3-seconds %}): what to prioritize first
+- [How to Write Homepage Copy That Converts Enterprise Buyers]({% post_url 2025-12-03-how-to-write-homepage-copy-that-converts-enterprise-buyers %}): enterprise-specific copywriting
+- [The Paradox of Choice]({% post_url 2026-01-28-the-paradox-of-choice-why-your-website-menu-is-killing-your-conversions %}): the simplicity these companies share
+- [The Specificity Secret]({% post_url 2026-01-21-the-specificity-secret-turning-vague-praise-into-high-converting-trust-signals %}): how to get as specific as Datadog
+- [What Your Competitors' Homepages Are Doing Better]({% post_url 2025-12-03-what-your-competitors-homepages-are-doing-better-than-yours %}): running a teardown on your own competitors
 
 **Want expert analysis of your homepage compared to successful competitors?** Get a comprehensive teardown that shows specifically what's working and what needs to change. [Learn more at hmpgr.com](https://hmpgr.com).

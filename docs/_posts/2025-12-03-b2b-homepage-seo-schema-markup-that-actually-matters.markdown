@@ -421,7 +421,7 @@ For larger sites, consider generating schema dynamically.
 
 ## The bottom line
 
-Schema markup is technical SEO that most B2B companies ignore or implement poorly. For broader technical considerations, see [Homepage Performance vs. Conversion](/2025/12/03/homepage-performance-vs-conversion-finding-the-balance.html). Doing it right gives you:
+Schema markup is technical SEO that most B2B companies ignore or implement poorly. For broader technical considerations, see [Homepage Performance vs. Conversion]({% post_url 2025-12-03-homepage-performance-vs-conversion-finding-the-balance %}). Doing it right gives you:
 - Better search visibility
 - Enhanced search result appearance
 - More accurate knowledge panels
@@ -431,8 +431,8 @@ Start with Organization and SoftwareApplication schema. Test thoroughly. Expand 
 
 ## Related reading
 
-- [Homepage Performance vs. Conversion](/2025/12/03/homepage-performance-vs-conversion-finding-the-balance.html) — finding the right balance
-- [The 20-Minute Homepage Audit](/2025/12/03/the-20-minute-homepage-audit-what-to-check-right-now.html) — quick diagnostic checklist
-- [How to Structure Your B2B Homepage](/2025/12/03/how-to-structure-your-b2b-homepage-for-maximum-conversions.html) — the complete framework
+- [Homepage Performance vs. Conversion]({% post_url 2025-12-03-homepage-performance-vs-conversion-finding-the-balance %}): finding the right balance
+- [The 20-Minute Homepage Audit]({% post_url 2025-12-03-the-20-minute-homepage-audit-what-to-check-right-now %}): quick diagnostic checklist
+- [How to Structure Your B2B Homepage]({% post_url 2025-12-03-how-to-structure-your-b2b-homepage-for-maximum-conversions %}): the complete framework
 
 **Want expert implementation of schema markup optimized for B2B?** Get a comprehensive technical SEO audit that includes schema recommendations. [Learn more at hmpgr.com](https://hmpgr.com).

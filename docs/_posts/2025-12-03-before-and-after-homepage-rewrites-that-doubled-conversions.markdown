@@ -25,7 +25,7 @@ Subheadline: "Monitor 100+ endpoints with alerts in under 30 seconds"
 - A clear ICP (teams running APIs) instead of "modern infrastructure."
 - Outcome-focused (prevent customer impact) instead of technology-focused (AI-powered).
 
-**Lesson:** Replace technology with outcomes. Replace adjectives with metrics. (See [why your value proposition isn't clear](/2025/12/03/why-your-homepages-value-proposition-isnt-clear-with-examples.html) for more examples.)
+**Lesson:** Replace technology with outcomes. Replace adjectives with metrics. (See [why your value proposition isn't clear]({% post_url 2025-12-03-why-your-homepages-value-proposition-isnt-clear-with-examples %}) for more examples.)
 
 ## Case 2: how instant value drove 2.3x more leads
 
@@ -45,7 +45,7 @@ Secondary CTA: "Book Demo"
 - "See Your Data" is more specific than "Learn More."
 - Demo became secondary for already-engaged visitors.
 
-**Lesson:** Lower the friction of your primary CTA. Let people experience value before committing to calls. More on this in [CTA Hierarchy](/2025/12/03/cta-hierarchy-where-to-place-your-calls-to-action.html).
+**Lesson:** Lower the friction of your primary CTA. Let people experience value before committing to calls. For more ways to lower the ask, see [Beyond "Book a Demo"]({% post_url 2026-03-27-beyond-book-a-demo-why-your-high-friction-website-is-costing-you-leads %}). More on hierarchy in [CTA Hierarchy]({% post_url 2025-12-03-cta-hierarchy-where-to-place-your-calls-to-action %}).
 
 ## Case 3: how job-based organization boosted trials 45%
 
@@ -182,7 +182,7 @@ Outcome-focused sections:
 - Addressed specific stakeholder needs (passing audits, proving to customers).
 - Reduced cognitive load (clear why each feature matters).
 
-**Lesson:** Features are capabilities. Outcomes are reasons to buy. Lead with outcomes.
+**Lesson:** Features are capabilities. Outcomes are reasons to buy. Lead with outcomes. More in [Stop Talking Features, Start Selling Outcomes]({% post_url 2025-12-29-stop-talking-features-start-selling-solutions-the-homepage-shift-your-saas-needs %}).
 
 ## Common patterns in successful rewrites
 
@@ -223,20 +223,23 @@ You don't need to guess what will work for your homepage.
 
 **4. Iterate.** Successful homepages aren't optimized once — they're continuously improved.
 
-## The meta-lesson
+## The bigger lesson
 
 None of these rewrites succeeded because they followed a template. They succeeded because they:
 - Understood their specific ICP deeply.
 - Addressed real objections and friction.
-- Made the core value proposition crystal clear.
+- Made the core value proposition unmistakable.
 - Removed barriers to conversion.
 
 Your homepage should be optimized for your buyers, not for generic best practices.
 
 ## Related reading
 
-- [Message Clarity Test](/2025/12/03/message-clarity-test-does-your-homepage-pass.html) — does your homepage pass?
-- [How to Write Homepage Copy That Converts Enterprise Buyers](/2025/12/03/how-to-write-homepage-copy-that-converts-enterprise-buyers.html) — enterprise-specific copywriting
-- [Homepage Teardowns](/2025/12/03/homepage-teardowns-what-top-b2b-saas-companies-get-right.html) — what top companies get right
+- [Message Clarity Test]({% post_url 2025-12-03-message-clarity-test-does-your-homepage-pass %}): does your homepage pass?
+- [How to Write Homepage Copy That Converts Enterprise Buyers]({% post_url 2025-12-03-how-to-write-homepage-copy-that-converts-enterprise-buyers %}): enterprise-specific copywriting
+- [Homepage Teardowns]({% post_url 2025-12-03-homepage-teardowns-what-top-b2b-saas-companies-get-right %}): what top companies get right
+- [Stop Talking Features, Start Selling Outcomes]({% post_url 2025-12-29-stop-talking-features-start-selling-solutions-the-homepage-shift-your-saas-needs %}): the outcome-first principle behind Case 8
+- [The B2B Pricing Page]({% post_url 2026-12-09-the-b2b-pricing-page-show-the-price-and-make-the-choice-easy %}): the pricing change behind Case 6
+- [Help Buyers Self-Select]({% post_url 2026-10-14-help-b2b-buyers-self-select-and-filter-out-bad-fit-leads %}): the segmentation behind Case 5
 
 **Want expert analysis of what changes would most impact your conversion rate?** Get a comprehensive audit with specific before-and-after recommendations. [Learn more at hmpgr.com](https://hmpgr.com).

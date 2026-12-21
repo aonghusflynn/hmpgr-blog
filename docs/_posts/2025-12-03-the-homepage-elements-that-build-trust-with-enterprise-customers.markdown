@@ -127,7 +127,7 @@ Enterprise buyers don't want to rip out their existing stack. They need confiden
 - Data import/export capabilities
 - Pre-built connectors vs. custom integration effort
 
-**Trust signal:** A robust integrations page demonstrates you understand enterprise tech stacks and have integrated successfully with complex environments before.
+**Trust signal:** A thorough integrations page demonstrates you understand enterprise tech stacks and have integrated successfully with complex environments before.
 
 ## Real team transparency
 
@@ -189,7 +189,7 @@ Poor content = sloppy product in their minds.
 
 ## What enterprise trust looks like
 
-Enterprise trust isn't about every element being perfect. It's about consistently signaling:
+Every element doesn't have to be perfect. What enterprise buyers need is consistent evidence of:
 - We understand enterprise needs
 - We've solved problems at this scale before
 - We're stable and secure
@@ -201,8 +201,12 @@ Hit 80% of these well and you pass the trust threshold that opens enterprise con
 
 ## Related reading
 
-- [7 Trust Signals You Can Add This Week](/2025/12/03/7-trust-signals-you-can-add-to-your-homepage-this-week.html) — quick wins you can implement today
-- [How to Write Homepage Copy That Converts Enterprise Buyers](/2025/12/03/how-to-write-homepage-copy-that-converts-enterprise-buyers.html) — enterprise-specific copywriting
-- [Homepage Teardowns](/2025/12/03/homepage-teardowns-what-top-b2b-saas-companies-get-right.html) — how top companies build trust
+- [7 Trust Signals You Can Add This Week]({% post_url 2025-12-03-7-trust-signals-you-can-add-to-your-homepage-this-week %}): quick wins you can implement today
+- [How to Write Homepage Copy That Converts Enterprise Buyers]({% post_url 2025-12-03-how-to-write-homepage-copy-that-converts-enterprise-buyers %}): enterprise-specific copywriting
+- [Homepage Teardowns]({% post_url 2025-12-03-homepage-teardowns-what-top-b2b-saas-companies-get-right %}): how top companies build trust
+- [Social Proof on B2B Websites]({% post_url 2026-01-02-the-unseen-force-how-social-proof-drives-b2b-website-conversions %}): where to place proof on the page
+- [How to Turn Vague Testimonials Into Ones That Sell]({% post_url 2026-01-16-the-trust-factor-how-to-turn-vague-testimonials-into-conversion-engines %}): testimonials enterprise buyers believe
+- [Your About Page Isn't About You]({% post_url 2026-03-02-your-about-page-is-not-about-you %}): turning the About page into a trust signal
+- [The B2B Pricing Page]({% post_url 2026-12-09-the-b2b-pricing-page-show-the-price-and-make-the-choice-easy %}): pricing transparency for enterprise buyers
 
 **Want an expert assessment of how your homepage builds (or undermines) enterprise trust?** Get a comprehensive audit that identifies trust gaps and specific fixes. [Learn more at hmpgr.com](https://hmpgr.com).

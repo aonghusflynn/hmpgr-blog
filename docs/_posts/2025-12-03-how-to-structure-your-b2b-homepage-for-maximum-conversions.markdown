@@ -5,7 +5,7 @@ date: 2025-12-03
 categories: structure conversion homepage
 ---
 
-B2B homepage structure isn't about following a template. It's about guiding visitors through a logical journey from awareness to action.
+Good B2B homepage structure guides visitors through a logical journey from awareness to action. A template alone won't do that.
 
 ## Foundation: information hierarchy
 
@@ -304,8 +304,12 @@ Adjust your structure based on actual user behavior, not assumptions.
 
 ## Related reading
 
-- [Above the Fold](/2025/12/03/above-the-fold-what-b2b-buyers-need-to-see-in-3-seconds.html) — what buyers need to see in 3 seconds
-- [CTA Hierarchy](/2025/12/03/cta-hierarchy-where-to-place-your-calls-to-action.html) — where to place your calls-to-action
-- [7 Trust Signals You Can Add This Week](/2025/12/03/7-trust-signals-you-can-add-to-your-homepage-this-week.html) — quick wins for social proof
+- [Above the Fold]({% post_url 2025-12-03-above-the-fold-what-b2b-buyers-need-to-see-in-3-seconds %}): what buyers need to see in 3 seconds
+- [CTA Hierarchy]({% post_url 2025-12-03-cta-hierarchy-where-to-place-your-calls-to-action %}): where to place your calls-to-action
+- [7 Trust Signals You Can Add This Week]({% post_url 2025-12-03-7-trust-signals-you-can-add-to-your-homepage-this-week %}): quick wins for social proof
+- [Social Proof on B2B Websites]({% post_url 2026-01-02-the-unseen-force-how-social-proof-drives-b2b-website-conversions %}): placing proof throughout the page
+- [The Skim Test]({% post_url 2026-02-04-the-skim-test-how-to-convert-the-b2b-buyer-who-has-no-time-to-read %}): making each section work for scanners
+- [What Makes the Best Website in the World?]({% post_url 2025-12-07-what-makes-the-best-website-in-the-world %}): the principles behind the structure
+- [How to Write a "How It Works" Section]({% post_url 2026-06-01-how-to-write-a-how-it-works-section-that-converts %}): writing Section 5 well
 
 **Want expert analysis of your homepage structure and specific recommendations?** Get a comprehensive audit that evaluates your information architecture and conversion flow. [Learn more at hmpgr.com](https://hmpgr.com).

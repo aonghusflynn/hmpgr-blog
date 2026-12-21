@@ -1,75 +1,76 @@
 ---
+layout: post
 title: "What Makes the Best Website in the World?"
-description: "Discover the principles and values that define world-class websites - from accessibility and trust to customer success and sustainability."
-keywords: "best website design, website best practices, user-centered design, accessible websites, sustainable web design"
-date: 2024-12-05
+description: "The values and principles behind great websites, from trust and accessibility to customer success and sustainability."
+date: 2025-12-07
+categories: [principles]
+redirect_from:
+  - /2024/12/what-makes-the-best-website-in-the-world/
 ---
 
-# What Makes the Best Website in the World?
+The difference between a good website and a great one isn't design trends or animations. It's whether the site is built around a few values that put the customer first while still growing the business.
 
-Your website might be costing you enterprise deals without you knowing. The difference between good and great isn't design trends or fancy animations. It's whether you've built around the principles that drive trust, conversion, and customer success.
-
-What separates world-class B2B websites from the rest? A handful of values that put the customer first while still growing the business.
+These are the ones I've come back to over twenty years of running large websites.
 
 ## Core values
 
 ### Trust
 
-Trust is the foundation. That means:
+Everything else depends on this. In practice it means:
 
-- Treating user data with respect.
-- Not contacting people who don't want to be contacted.
-- Keeping every web property secure.
+- treating user data with respect
+- not contacting people who don't want to be contacted
+- keeping every web property secure
 
-Without trust, everything else falls apart.
+On a B2B homepage, trust is also something you have to show, not just practise. [The Homepage Elements That Build Trust With Enterprise Customers]({% post_url 2025-12-03-the-homepage-elements-that-build-trust-with-enterprise-customers %}) goes into how.
 
 ### Customer success
 
-Give customers what they need to be successful — clear information on which product to buy, training, add-ons, good demos, free trials. The site should enable their success, not just showcase your product.
+Give customers what they need to succeed: clear information on which product to buy, training, good demos, free trials. The site should help them get value, not just show off your product.
 
 ### Innovation
 
-Create solutions that serve customer needs. Know the difference between real innovation and flashy experiences that look great but don't help anyone. Innovation should solve problems, not invent them.
+Build things that serve a real need. Know the difference between innovation that solves a problem and flashy experiences that look great but help nobody.
 
 ### Equality
 
-The website is for everyone. Accessibility is how that happens. Meeting accessibility standards isn't optional.
+A website is for everyone, and accessibility is how that happens. Meeting accessibility standards isn't optional.
 
 ### Sustainability
 
-Can we lower the energy our data centers use by building lighter, more efficient sites? At scale, small reductions in the power required to serve a page add up to a real environmental footprint.
+Lighter, more efficient pages use less energy to serve. On a single page the saving is tiny. Across millions of page views, it adds up to a real footprint. Lighter pages also load faster, which helps conversion. See [Homepage Performance vs. Conversion]({% post_url 2025-12-03-homepage-performance-vs-conversion-finding-the-balance %}).
 
-## Principles for customer-centered websites
+## Principles for customer-centred websites
 
 ### Think universal
 
-A website is for everyone, on any device, in any country. Design with that in mind from the start.
+Design for any device, in any country, from the start.
 
 ### Keep it simple
 
-Use the language people actually search for. A web page isn't a magazine ad. Clarity beats cleverness.
+Use the words people actually search for. A web page isn't a magazine ad, and clarity beats cleverness. The [Message Clarity Test]({% post_url 2025-12-03-message-clarity-test-does-your-homepage-pass %}) is a good way to check.
 
-### Value exchange
+### Make it a fair exchange
 
-When you ask for prospect details, don't make it feel like a rip-off. The right offer at the right time. If you're asking for their information, give them something useful back.
+When you ask for someone's details, give them something useful back, at the right time. A form that feels like a toll booth damages trust. [The Friction Fix]({% post_url 2026-02-11-the-friction-fix-how-to-stop-losing-leads-at-the-finish-line %}) has practical ways to make the exchange feel fair.
 
 ### Consider the journey
 
-Don't design content in isolation. Think about intent:
-- Where did they come from?
-- Where will they go next?
-- What do you want them to do?
+Don't design any page in isolation. For every page, ask:
 
-Context matters.
+- Where did this visitor come from?
+- Where will they go next?
+- What do we want them to do?
 
 ## The bottom line
 
-The best website in the world isn't about the latest design trends or the fanciest animations. It's values-driven design that puts users first, stays accessible, and delivers something real at every touchpoint.
+The best website in the world is built on values: it puts people first, works for everyone, and gives something useful at every step.
 
 ## Related reading
 
-- [The Homepage Elements That Build Trust With Enterprise Customers](/2025/12/03/the-homepage-elements-that-build-trust-with-enterprise-customers.html) — building trust that converts
-- [How to Structure Your B2B Homepage](/2025/12/03/how-to-structure-your-b2b-homepage-for-maximum-conversions.html) — structure for conversion
-- [Message Clarity Test](/2025/12/03/message-clarity-test-does-your-homepage-pass.html) — does your messaging work?
+- [How to Structure Your B2B Homepage]({% post_url 2025-12-03-how-to-structure-your-b2b-homepage-for-maximum-conversions %}): turning these principles into a page
+- [The Psychology of B2B First Impressions]({% post_url 2025-12-03-the-psychology-of-b2b-first-impressions %}): what visitors judge before they read
+- [Beyond "Book a Demo"]({% post_url 2026-03-27-beyond-book-a-demo-why-your-high-friction-website-is-costing-you-leads %}): designing for the whole journey, not just the ready buyer
+- [Your About Page Isn't About You]({% post_url 2026-03-02-your-about-page-is-not-about-you %}): putting these values on your About page
 
-Does your site reflect these principles? [Get an expert analysis of your homepage](https://hmpgr.com) to see where you stand.
+Does your site reflect these principles? [Get an expert audit at hmpgr.com](https://hmpgr.com).

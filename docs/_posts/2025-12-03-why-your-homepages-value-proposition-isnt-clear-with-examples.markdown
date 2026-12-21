@@ -182,14 +182,16 @@ Headline, sales pitch, ad copy — all should stem from this one clear value pro
 
 ## Why this matters
 
-An unclear value proposition isn't just a messaging problem. It's a revenue problem. Every confused visitor who bounces is a potential customer you lost. Multiply that across thousands of monthly visitors and unclear messaging becomes a six-figure mistake.
+An unclear value proposition is a revenue problem as much as a messaging one. Every confused visitor who bounces is a potential customer you lost. Multiply that across thousands of monthly visitors and unclear messaging becomes a six-figure mistake.
 
 Good news: this is entirely within your control. It doesn't take a redesign or new features. Just clear thinking and the willingness to be specific.
 
 ## Related reading
 
-- [Message Clarity Test](/2025/12/03/message-clarity-test-does-your-homepage-pass.html) — test your messaging systematically
-- [Before & After: Homepage Rewrites](/2025/12/03/before-and-after-homepage-rewrites-that-doubled-conversions.html) — real value prop transformations
-- [How to Write Homepage Copy That Converts Enterprise Buyers](/2025/12/03/how-to-write-homepage-copy-that-converts-enterprise-buyers.html) — enterprise-specific copywriting
+- [Message Clarity Test]({% post_url 2025-12-03-message-clarity-test-does-your-homepage-pass %}): test your messaging systematically
+- [Before & After: Homepage Rewrites]({% post_url 2025-12-03-before-and-after-homepage-rewrites-that-doubled-conversions %}): real value prop transformations
+- [How to Write Homepage Copy That Converts Enterprise Buyers]({% post_url 2025-12-03-how-to-write-homepage-copy-that-converts-enterprise-buyers %}): enterprise-specific copywriting
+- [Stop Talking Features, Start Selling Outcomes]({% post_url 2025-12-29-stop-talking-features-start-selling-solutions-the-homepage-shift-your-saas-needs %}): turning features into outcomes
+- [Beyond Keywords: Writing in Your Customer's Own Words]({% post_url 2025-12-30-beyond-keywords-how-to-speak-your-customers-language-for-massive-conversions %}): where to find better words
 
 **Want an expert analysis of your homepage's value proposition and specific rewrites?** Get a comprehensive audit that clarifies your messaging from a buyer's perspective. [Learn more at hmpgr.com](https://hmpgr.com).

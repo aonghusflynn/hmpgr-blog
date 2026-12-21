@@ -205,8 +205,10 @@ Your competitive advantage comes from serving customers better in ways competito
 
 ## Related reading
 
-- [Homepage Teardowns](/2025/12/03/homepage-teardowns-what-top-b2b-saas-companies-get-right.html) — what top companies get right
-- [Before & After: Homepage Rewrites](/2025/12/03/before-and-after-homepage-rewrites-that-doubled-conversions.html) — real transformations that worked
-- [The 20-Minute Homepage Audit](/2025/12/03/the-20-minute-homepage-audit-what-to-check-right-now.html) — quick self-assessment
+- [Homepage Teardowns]({% post_url 2025-12-03-homepage-teardowns-what-top-b2b-saas-companies-get-right %}): what top companies get right
+- [Before & After: Homepage Rewrites]({% post_url 2025-12-03-before-and-after-homepage-rewrites-that-doubled-conversions %}): real transformations that worked
+- [The 20-Minute Homepage Audit]({% post_url 2025-12-03-the-20-minute-homepage-audit-what-to-check-right-now %}): quick self-assessment
+- [The Specificity Secret]({% post_url 2026-01-21-the-specificity-secret-turning-vague-praise-into-high-converting-trust-signals %}): closing the specificity gap
+- [Beyond "Book a Demo"]({% post_url 2026-03-27-beyond-book-a-demo-why-your-high-friction-website-is-costing-you-leads %}): giving value before asking
 
 **Want expert analysis of how your homepage compares to top competitors?** Get a comprehensive competitive audit that identifies specific gaps and opportunities. [Learn more at hmpgr.com](https://hmpgr.com).

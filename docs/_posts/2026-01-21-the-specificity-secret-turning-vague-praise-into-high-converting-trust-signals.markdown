@@ -1,70 +1,66 @@
 ---
 layout: post
-title: "The Specificity Secret: Turning Vague Praise Into High-Converting Trust Signals"
+title: "The Specificity Secret: Replace Vague Claims With Numbers Buyers Believe"
 date: 2026-01-21 08:26:13
-categories: [conversion, growth]
+categories: [conversion, copywriting]
 ---
 
 Most B2B websites have a believability problem.
 
-You claim to be the "leading solution." You promise "world-class support." You tell prospects you'll help them "scale efficiently."
+You're the "leading solution". You offer "world-class support". You help customers "scale efficiently". So does every competitor. When every homepage says the same thing, buyers stop reading it as information and start reading it as marketing.
 
-So does every competitor. And when every headline reads the same, prospects stop reading, stop trusting, and stop clicking.
+The fix is simple to describe and a bit harder to do: replace adjectives with specifics.
 
-The fix is to swap generic claims for specific ones.
+## Why vague claims cost you
 
-## Why vague claims kill conversion
+A vague claim makes the visitor do the work. "We help you grow" leaves them to figure out how, by how much, and whether it applies to them. Most won't bother.
 
-Vague language is a cognitive drain. When a visitor reads "we help you grow," their brain has to do the work of figuring out *how*.
+A specific claim reads as a fact. "Customers cut cost-per-acquisition by 14% in the first quarter" is something they can picture, remember and repeat to a colleague.
 
-In B2B, time is the scarcest resource. If a founder or marketing manager can't grasp your value in three seconds, they leave. Generic praise reads as marketing fluff. Specific numbers read as facts.
+## Find the adjectives
 
-## Audit your own messaging
+Open your homepage and highlight every adjective that doesn't have a number or a concrete result next to it. The usual suspects:
 
-Open your homepage. Find every adjective that doesn't have a number or a specific result attached to it.
+- fast
+- easy
+- powerful
+- reliable
+- cost-effective
+- seamless
 
-The usual offenders:
-*   Fast
-*   Easy
-*   Reliable
-*   Cost-effective
-*   Powerful
+Each one is a claim you haven't backed up.
 
-### The "so what?" test
-For every claim on the page, ask "so what?"
+## Ask "so what?", then "how much?"
 
-"Our dashboard is intuitive" — so what? "So your team can save four hours of manual data entry a week." Use that second sentence as the headline instead.
+For each highlighted word, push it twice.
 
-## Fix your social proof
+"Our dashboard is intuitive." So what? *Your team spends less time on reporting.* How much less? *About four hours a week.*
 
-Testimonials are the backbone of B2B trust. "They were great to work with" wastes the slot.
+That last answer is your copy: "Get four hours a week back from manual reporting."
 
-### Make it verifiable
-Don't just list logos. Attach a specific outcome to each name.
+A few more:
 
-*   **Weak:** "hmpgr helped us improve our website." — *SaaS Founder*
-*   **Strong:** "hmpgr identified three bottlenecks that were costing us $2,000 a month in lost leads." — *CEO at TechFlow*
+| Vague | Specific |
+|---|---|
+| Better ROI | 14% lower cost-per-acquisition |
+| Quick setup | Live in under 15 minutes |
+| Reliable | 99.95% uptime over the last 12 months |
+| Great support | Median first response: 9 minutes |
 
-### Put it next to the CTA
-Stop burying your best social proof on a dedicated "Customers" page. No one visits that page until they're already sold.
+Only use numbers you can stand behind. An unprovable figure is worse than an adjective, because buyers who check will stop trusting everything else on the page.
 
-A quote about how easy your onboarding is belongs right next to "Start Free Trial."
+## Apply it to your proof
 
-## Pro tip: the contextual quote
-Don't just slap a name on a testimonial. Include the job title and the specific problem the person solved. "Head of Growth" attached to a quote about lead quality lands harder for a fellow marketing manager than a generic "CEO" line.
+The same rule applies to testimonials and logos. A logo with a one-line result attached ("Acme cut churn 40%") does more than a logo on its own. A quote from a "Head of Growth" about lead quality lands better with a marketing manager than a generic "CEO" line. I cover how to collect those quotes in [How to Turn Vague Testimonials Into Ones That Sell]({% post_url 2026-01-16-the-trust-factor-how-to-turn-vague-testimonials-into-conversion-engines %}).
 
-## Let the numbers do the talking
+## The competitor swap test
 
-If your product is fast, say how fast.
-If it saves money, show a percentage.
+Take your headline and put a competitor's name on it. If it still reads as true, it's too vague. Specific claims are hard to copy, because they're about your results. The [Message Clarity Test]({% post_url 2025-12-03-message-clarity-test-does-your-homepage-pass %}) has this and a dozen other checks.
 
-*   Instead of "Better ROI," try "14% lower cost-per-acquisition."
-*   Instead of "Quick setup," try "Go live in under 15 minutes."
+## Related reading
 
-Specific numbers are sticky. They stay in the visitor's head after they've closed the tab.
+- [Why Your Homepage's Value Proposition Isn't Clear]({% post_url 2025-12-03-why-your-homepages-value-proposition-isnt-clear-with-examples %}): superlatives versus specifics, with examples
+- [What Your Competitors' Homepages Are Doing Better Than Yours]({% post_url 2025-12-03-what-your-competitors-homepages-are-doing-better-than-yours %}): specificity is usually the first gap
+- [Stop Talking Features, Start Selling Outcomes]({% post_url 2025-12-29-stop-talking-features-start-selling-solutions-the-homepage-shift-your-saas-needs %}): turning features into results
 
-## Audit your homepage
-
-Founders are usually too close to their own product to see the fluff. An outside read finds it fast.
-
-**Ready to see what's holding your growth back?** [Run a free audit at hmpgr.com](https://hmpgr.com).
+Founders are usually too close to their own copy to see the fluff. [An expert audit from hmpgr](https://hmpgr.com) finds it quickly.

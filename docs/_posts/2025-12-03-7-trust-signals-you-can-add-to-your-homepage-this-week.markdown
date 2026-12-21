@@ -9,7 +9,7 @@ You don't need a redesign to build more trust. Most of the high-impact trust sig
 
 Enterprise buyers are professionally paranoid. They've been burned by vendors who overpromised. They've watched startups disappear mid-contract. They've dealt with breaches, compliance failures, and products that didn't scale.
 
-Your job is to eliminate every trust objection before they think of it. Here are the trust signals that actually move the needle for B2B tech companies.
+Your job is to eliminate every trust objection before they think of it. Here are the trust signals that make the biggest difference for B2B tech companies.
 
 ## Recognizable customer logos
 
@@ -66,7 +66,7 @@ Anonymous quotes are worthless. "This tool changed everything! — Tech Company 
 - A specific outcome or metric
 - A recent date
 
-"Sarah Chen, VP Engineering at DataScale: 'We reduced deployment time from 4 hours to 15 minutes. The team actually enjoys releases now.'" That works because it's verifiable, specific, and recent.
+"Sarah Chen, VP Engineering at DataScale: 'We reduced deployment time from 4 hours to 15 minutes. The team actually enjoys releases now.'" That works because it's verifiable, specific, and recent. For how to get quotes like that from your customers, see [How to Turn Vague Testimonials Into Ones That Sell]({% post_url 2026-01-16-the-trust-factor-how-to-turn-vague-testimonials-into-conversion-engines %}).
 
 ## Case studies that tell stories
 
@@ -144,16 +144,20 @@ Don't treat all trust signals equally. Lead with your strongest:
 3. Security certification (if relevant to your ICP)
 4. Strong testimonial (if you have one)
 
-One excellent trust signal above the fold beats five mediocre ones buried on page three. For enterprise-specific trust building, see [The Homepage Elements That Build Trust With Enterprise Customers](/2025/12/03/the-homepage-elements-that-build-trust-with-enterprise-customers.html).
+One excellent trust signal above the fold beats five mediocre ones buried on page three. For enterprise-specific trust building, see [The Homepage Elements That Build Trust With Enterprise Customers]({% post_url 2025-12-03-the-homepage-elements-that-build-trust-with-enterprise-customers %}).
 
-## The real goal
+## Why this matters
 
 Trust signals aren't about bragging. They're about eliminating friction in the buying process. Every trust objection you address preemptively is one less reason for a qualified prospect to leave.
 
 ## Related reading
 
-- [The Homepage Elements That Build Trust With Enterprise Customers](/2025/12/03/the-homepage-elements-that-build-trust-with-enterprise-customers.html) — comprehensive enterprise trust guide
-- [Above the Fold](/2025/12/03/above-the-fold-what-b2b-buyers-need-to-see-in-3-seconds.html) — where to place your best trust signal
-- [How to Structure Your B2B Homepage](/2025/12/03/how-to-structure-your-b2b-homepage-for-maximum-conversions.html) — complete page structure
+- [The Homepage Elements That Build Trust With Enterprise Customers]({% post_url 2025-12-03-the-homepage-elements-that-build-trust-with-enterprise-customers %}): comprehensive enterprise trust guide
+- [Above the Fold]({% post_url 2025-12-03-above-the-fold-what-b2b-buyers-need-to-see-in-3-seconds %}): where to place your best trust signal
+- [How to Structure Your B2B Homepage]({% post_url 2025-12-03-how-to-structure-your-b2b-homepage-for-maximum-conversions %}): complete page structure
+- [Social Proof on B2B Websites]({% post_url 2026-01-02-the-unseen-force-how-social-proof-drives-b2b-website-conversions %}): where to place proof on the page
+- [How to Turn Vague Testimonials Into Ones That Sell]({% post_url 2026-01-16-the-trust-factor-how-to-turn-vague-testimonials-into-conversion-engines %}): getting specific quotes from customers
+- [The B2B Pricing Page]({% post_url 2026-12-09-the-b2b-pricing-page-show-the-price-and-make-the-choice-easy %}): putting transparent pricing into practice
+- [Your About Page Isn't About You]({% post_url 2026-03-02-your-about-page-is-not-about-you %}): team transparency on the About page
 
 **Want to know which trust signals you're missing and where to place them?** Get an expert audit that analyzes your homepage's credibility from an enterprise buyer's perspective. [Learn more at hmpgr.com](https://hmpgr.com).

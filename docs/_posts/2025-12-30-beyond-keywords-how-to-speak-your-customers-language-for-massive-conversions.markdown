@@ -1,81 +1,77 @@
 ---
 layout: post
-title: "Beyond Keywords: How to Speak Your Customer's Language for Massive Conversions"
+title: "Beyond Keywords: How to Write Homepage Copy in Your Customer's Own Words"
 date: 2025-12-30 21:51:33
-categories: [conversion, growth]
+categories: [conversion, copywriting]
+redirect_from:
+  - /2025/12/beyond-features-unlocking-homepage-conversions-with-your-customers-why/
 ---
 
-Your website is built for your business. Is it built for your customer?
+Keyword research tells you what people type into Google. It doesn't tell you how they describe the problem to a colleague, what they were worried about before they bought, or what made them finally pick someone. That's the language that converts, and you already have most of it. It's sitting in your sales calls and support inbox.
 
-We get lost in the technicalities of SEO. We chase keywords and backlinks. That matters, but it's only half the story. The conversion magic happens when you speak directly to what your customer actually needs.
+## Why their words beat yours
 
-## Talk outcomes, not features
+Your team describes the product in terms of how it works. Customers describe it in terms of what was going wrong before. When a visitor reads their own phrasing back on your homepage, they recognise the problem instantly and assume you understand it.
 
-When you bought the last thing you bought, did you buy it because of the spec sheet, or because of what it did for you? Your B2B customers are no different. They don't want a tool, they want a result.
+"Real-time reporting dashboard" is your language. "I'm sick of building the board deck from five spreadsheets on a Sunday night" is theirs.
 
-### Feature vs. benefit
+## Where to find the language
 
-*   **Feature:** Our software has an AI-powered reporting dashboard.
-*   **Benefit:** See your team's performance in seconds instead of compiling reports for hours.
+### Sales calls
 
-One is a description. The other is a promise.
+Your sales team hears the same pain points every week. Listen to a handful of recorded calls, or sit in on a few. Write down:
 
-## Find the customer's actual "why"
+- the phrase prospects use to describe the problem in the first two minutes
+- the objections that come up more than once
+- the moment the prospect gets interested, and what was said just before it
 
-To speak their language you have to know their language. Three places to mine it:
+### Support tickets
 
-### 1. Listen to your sales calls
+Tickets show what the product actually does for people, and where they get confused. Tag a month of them by theme. A question that keeps coming up is often a sign the homepage didn't explain something clearly.
 
-Your sales team hears prospects' pain points and aspirations every day. What questions come up over and over? What objections? What words do prospects use to describe their problems?
+### Customer interviews
 
-*   **Action:** Review call recordings or sit in on sales meetings. Note the recurring phrases.
+Ask a few recent customers open questions:
 
-### 2. Read support tickets
+- What were you using before us, and what was wrong with it?
+- What would happen if you stopped using us tomorrow?
+- How would you describe us to a peer?
 
-Support interactions show you what's working and what's not, and what real-world problem your product actually solves.
+The last answer is often a better headline than anything your team will write.
 
-*   **Action:** Categorize tickets by issue. Recurring questions usually signal copy that's unclear on your homepage.
+### Reviews and forums
 
-### 3. Read reviews and forums
+Read reviews of your product and your competitors' on G2 or Capterra, plus the communities your buyers spend time in. Complaints about competitors are especially useful: they tell you which problems are still unsolved.
 
-Where do your ideal customers spend time online? Read reviews of similar products, industry forums, social groups. What are they complaining about? What do they celebrate?
+## Putting it on the page
 
-*   **Action:** Run keyword research focused on questions (what, how, why) to see what they're actually searching for.
+### Headline
 
-## Get their language onto the page
+Use the problem or outcome in the phrasing you heard most. "Close more deals without chasing paperwork" beats "The best B2B CRM" because a real buyer said something like it. If you want to check whether the result is clear enough, run it through the [Message Clarity Test]({% post_url 2025-12-03-message-clarity-test-does-your-homepage-pass %}).
 
-Once you have it, work it in.
+### Feature descriptions
 
-### 1. Rewrite the headline
+For every feature, add one line that answers "so what?" in the customer's terms. I go through this in more detail in [Stop Talking Features, Start Selling Outcomes]({% post_url 2025-12-29-stop-talking-features-start-selling-solutions-the-homepage-shift-your-saas-needs %}).
 
-Prime real estate. The homepage headline should land on the visitor's biggest need.
+### Problem and solution blocks
 
-*   **Action:** Test headlines that name a problem or promise a result. "Close More Deals, Faster, With Less Hassle" beats "The Best B2B CRM."
+Name the problem the way they'd say it, then show what changes.
 
-### 2. Rewrite the feature descriptions
+- **Problem:** "Losing hours every week to manual data entry?"
+- **Solution:** "Imports run automatically overnight, so Monday starts with clean numbers."
 
-For every feature you list, ask "so what?" Then answer it from the customer's side.
+### CTAs
 
-*   **Action:** Add a sentence to each feature that names the direct benefit. Use bullets so people can scan.
+Even the button can use their language. "See how much time you'd save" is more specific than "Learn more". There's more on button copy in [CTA Hierarchy]({% post_url 2025-12-03-cta-hierarchy-where-to-place-your-calls-to-action %}).
 
-### 3. Rewrite the CTAs
+## A useful frame: jobs to be done
 
-CTAs should describe the outcome too.
+Customers "hire" a product to do a job. Ask what job yours is hired for: reduce churn, pass an audit, stop a weekly fire drill. That job has a functional side (the task), an emotional side (how they want to feel) and a social side (how they want to look to their boss). Copy that touches all three lands harder than a feature list.
 
-*   **Action:** "See How You Can Save 10 Hours Weekly" or "Get Your Free Growth Plan" beats "Learn More."
+## Related reading
 
-## Pro tip: problem, agitate, solve
+- [Why Your Homepage's Value Proposition Isn't Clear]({% post_url 2025-12-03-why-your-homepages-value-proposition-isnt-clear-with-examples %}): jargon, cleverness and other clarity problems
+- [How to Write Homepage Copy That Converts Enterprise Buyers]({% post_url 2025-12-03-how-to-write-homepage-copy-that-converts-enterprise-buyers %}): matching language for multiple stakeholders
+- [The Specificity Secret]({% post_url 2026-01-21-the-specificity-secret-turning-vague-praise-into-high-converting-trust-signals %}): replacing vague claims with concrete ones
 
-A classic marketing framework that still works.
-
-*   **Problem:** State the pain point in the customer's words.
-*   **Agitate:** Show what happens if they ignore it.
-*   **Solve:** Introduce your solution as the way out.
-
-It builds empathy and urgency in a few lines.
-
-## See how your homepage stacks up
-
-Understanding the customer's perspective is the foundation of conversion optimization. When the page speaks to their actual needs, they don't just visit — they convert.
-
-**Get a free hmpgr audit at [hmpgr.com](https://hmpgr.com).**
+Want an outside read on whether your homepage sounds like your customers? [Get an expert audit at hmpgr.com](https://hmpgr.com).

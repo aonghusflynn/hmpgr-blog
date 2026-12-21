@@ -175,8 +175,11 @@ Your job is to pass the rapid-fire evaluation and earn the right to make your fu
 
 ## Related reading
 
-- [Above the Fold](/2025/12/03/above-the-fold-what-b2b-buyers-need-to-see-in-3-seconds.html) — the tactical checklist for first impressions
-- [7 Trust Signals You Can Add This Week](/2025/12/03/7-trust-signals-you-can-add-to-your-homepage-this-week.html) — quick trust wins
-- [How to Write Homepage Copy That Converts Enterprise Buyers](/2025/12/03/how-to-write-homepage-copy-that-converts-enterprise-buyers.html) — enterprise-specific copywriting
+- [Above the Fold]({% post_url 2025-12-03-above-the-fold-what-b2b-buyers-need-to-see-in-3-seconds %}): the tactical checklist for first impressions
+- [7 Trust Signals You Can Add This Week]({% post_url 2025-12-03-7-trust-signals-you-can-add-to-your-homepage-this-week %}): quick trust wins
+- [How to Write Homepage Copy That Converts Enterprise Buyers]({% post_url 2025-12-03-how-to-write-homepage-copy-that-converts-enterprise-buyers %}): enterprise-specific copywriting
+- [The 5-Second Test]({% post_url 2026-02-06-the-5-second-rule-is-your-homepage-losing-customers-before-they-even-scroll %}): turning first impressions into a hero section
+- [Why Your Homepage Isn't Converting]({% post_url 2025-12-03-why-your-homepage-isnt-converting-and-how-to-fix-it %}): from first impression to fix
+- [What Makes the Best Website in the World?]({% post_url 2025-12-07-what-makes-the-best-website-in-the-world %}): the values behind a good first impression
 
 **Want to know what your homepage actually communicates in those critical first 10 seconds?** Get an expert audit that evaluates your site from a B2B buyer's perspective. [Learn more at hmpgr.com](https://hmpgr.com).
